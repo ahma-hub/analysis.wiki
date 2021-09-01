@@ -64,3 +64,43 @@ pip install -r requirements.txt
 
 ## Data acquisition setup
 [[images/hardware.jpg]]
+
+### Target device
+We use Raspberry Pi (1,2,3) in our setup. It is connected to the host analysis machine over Ethernet via SSH. The SSH IP configuration can be modified in `generate_traces_pico.py `.
+
+```python
+ssh.connect('192.168.1.177', username='pi')
+```
+
+### Oscilloscope, Amplifiers and Probe
+We use Langer PA-303 +30dB for amplifier, connected to a H-Field Probe (Langer RF-R 0.3-3) and  Picoscope 6407 1GHz bandwith. The probe through amplifier is connected to port A, while the trigger from target device is connected to port B of the Picoscope. 
+
+### Wrapper configuration
+
+To trigger the oscilloscope, we launch a [wrapper](./wrapper) program on the device. This wrapper will simply send the trigger and launch the program we want to monitor for the according time. It is automatically called by generate\_traces\_pico.py. You just need to precise its path on the monitored device. The compiled wrapper must be stored in `/home/pi/wrapper` or can be modified in `generate_traces_pico.py `.
+
+### Command file
+
+You now need to provide the list of commands you want to monitor in a CSV-like file cmdFile.
+
+The file must be of this form: `pretrigger-command,command,tag`Every loop iteration will, for each line of the cmdFile, do the following:
+
+1. Execute the `pretrigger command` on the device via SSH
+2. Arm the oscilloscope
+3. Trigger the oscilloscope and execute the monitored `command`
+4. Record the data in a file named `tag-$randomId.dat`
+
+Example of a command file for launching keysniffer:
+```
+sudo rmmod kisni,./keyemu/emu.sh A 10,keyemu
+sudo insmod keysniffer/kisni-4.19.57-v7+.ko,./keyemu/emu.sh A 10,keyemu_kisni
+```
+
+### Launch process traces capture
+Example of traces capture:
+```bash
+./generate_traces_pico.py ./cmdFiles/cmdFile_bashlite.csv -c 3000 -d ./bashlite-2.43s-2Mss/ -t B --timebase 80 -n 5000000
+```
+
+This will capture 3000 traces from the oscilloscope, execute Bashlite malware on target device with path defined in cmdFile_bashlite.csv, and output traces to folder `./bashlite-2.43s-2Mss` on host analysis machine. The oscilloscope will be executed in Block mode for oscilloscope under sampling frequency "80". For more details please refer to `data-acquisition` repository.
+
