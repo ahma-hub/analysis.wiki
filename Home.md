@@ -77,7 +77,7 @@ We use Langer PA-303 +30dB for amplifier, connected to a H-Field Probe (Langer R
 
 ### Wrapper configuration
 
-To trigger the oscilloscope, we launch a [wrapper](./wrapper) program on the device. This wrapper will simply send the trigger and launch the program we want to monitor for the according time. It is automatically called by generate\_traces\_pico.py. You just need to precise its path on the monitored device. The compiled wrapper must be stored in `/home/pi/wrapper` or can be modified in `generate_traces_pico.py `.
+To trigger the oscilloscope, we launch a [wrapper](./wrapper) program on the device. This wrapper will simply send the trigger and launch the program we want to monitor for the according time. It is automatically called by generate\_traces\_pico.py. You just need to precise its path on the monitored device. The compiled wrapper can be stored in `/home/pi/wrapper` or its path can be modified in `generate_traces_pico.py `.
 
 ### Command file
 
@@ -105,6 +105,63 @@ Example of traces capture:
 This will capture 3000 traces from the oscilloscope, execute Bashlite malware on target device with path defined in cmdFile_bashlite.csv, and output traces to folder `./bashlite-2.43s-2Mss` on host analysis machine. The oscilloscope will be executed in Block mode for oscilloscope under sampling frequency "80". For more details please refer to `data-acquisition` repository.
 
 # Analysis Tools
+## Validation of test dataset
+### Requirements
+To be able to run the analysis you (might) need python 3.6 and the required packages:
+```python
+pip install -r requirements.txt
+```
+### Test dataset
+The testing spectrograms used in the paper can be dowload on the following website
+```
+https://zenodo.org/record/4668577
+```
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4668577.svg)](https://doi.org/10.5281/zenodo.4668577)
 
+### Evaluation of test dataset
+1. Initalization
+
+In order to initialize the location of the data you previously dowloaded, inside 
+the lists you need to run the script ``update_lists.sh``:
+```bash
+./update_lists  [directory where are stored the list] [directory where are stored the downloaded traces]
+```
+For example:
+```bash
+./update_lists  ./lists_selected_bandwidth/ ./traces_40bd_overlap_testing
+```
+
+2. Evaluation of Machine Learning (ML)
+To run the computation of the all the machine learning experiments, you can use
+the script ``run_ml.sh``:
+
+```
+./run_ml.sh  [directory where the lists are stored] [directory where the models are stored] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ]
+```
+
+The results are stored in the file ```log-evaluation.txt```.
+
+For example:
+```bash
+./ml_analysis/run_ml.sh ../lists_selected_bandwidth/ ../traces_40bd_overlap_testing ../pre-acc/
+```
+3. Evaluation of Deep Learning (DL) 
+
+To run the computation of the all the deep learning experiments, you can use
+the script ``run_dl.sh``:
+
+```
+./run_dl.sh  [directory where the lists are stored] [directory where the models are stored] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ]
+```
+
+The results are stored in the file ```evaluation_log_DL.txt```.
+
+For example:
+```bash
+./dl_analysis/run_ml.sh ../lists_selected_bandwidth/ ../traces_40bd_overlap_testing ../pre-acc/
+```
 # Pre-trained models
+This repository contains all the pretrained models for each scenario and each Deep Learning (DL) and Machine Learning (ML) algorithms. Deep Learning Algorithms are compressed in 7z format, they need to be uncompressed before usable with other modules, use `run_decompression.sh` to decompress files.
+
+
 
