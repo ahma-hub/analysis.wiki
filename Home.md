@@ -104,3 +104,7 @@ Example of traces capture:
 
 This will capture 3000 traces from the oscilloscope, execute Bashlite malware on target device with path defined in cmdFile_bashlite.csv, and output traces to folder `./bashlite-2.43s-2Mss` on host analysis machine. The oscilloscope will be executed in Block mode for oscilloscope under sampling frequency "80". For more details please refer to `data-acquisition` repository.
 
+# Analysis Tools
+
+# Pre-trained models
+
