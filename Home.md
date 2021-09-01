@@ -53,3 +53,13 @@ For details of commands to execute malware on target device, please refer to sub
 *Note: This repository is made for research purpose. We are not liable or responsible for any damage caused by the installation of viruses or malware on your computer, software, equipment or other property due to your access to this repository or any other use of this repository.*
 
 # Data acquisition
+The current repository contains all the scripts needed to interact with data acquisition interfaces published in the paper: "Obfuscation Revealed: Electromagnetic obfuscated malware classification".
+
+## Requirements
+
+This repository supports PicoScope® 6000 Series oscilloscope. To install required Python packages:
+```bash
+pip install -r requirements.txt
+```
+
+## Data acquisition setup
