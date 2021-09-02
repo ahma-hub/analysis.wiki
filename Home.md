@@ -63,8 +63,6 @@ pip install -r requirements.txt
 ```
 
 ## Data acquisition setup
-[[images/hardware.jpg]]
-
 ### Target device
 We use Raspberry Pi (1,2,3) in our setup. It is connected to the host analysis machine over Ethernet via SSH. The SSH IP configuration can be modified in `generate_traces_pico.py `.
 
@@ -73,6 +71,8 @@ ssh.connect('192.168.1.177', username='pi')
 ```
 
 ### Oscilloscope, Amplifiers and Probe
+[[images/hardware.jpg]]
+
 We use Langer PA-303 +30dB for amplifier, connected to a H-Field Probe (Langer RF-R 0.3-3) and  Picoscope 6407 1GHz bandwith. The probe through amplifier is connected to port A, while the trigger from target device is connected to port B of the Picoscope. 
 
 ### Wrapper configuration
