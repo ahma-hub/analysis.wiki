@@ -161,7 +161,7 @@ For example:
 ./dl_analysis/run_ml.sh ../lists_selected_bandwidth/ ../traces_40bd_overlap_testing ../pre-acc/
 ```
 # Pre-trained models
-This repository contains all the pretrained models for each scenario and each Deep Learning (DL) and Machine Learning (ML) algorithms. Deep Learning Algorithms are compressed in 7z format, they need to be uncompressed before usable with other modules, use `run_decompression.sh` to decompress files.
+This repository contains all the pre-trained models for each scenario and each Deep Learning (DL) and Machine Learning (ML) algorithms. Deep Learning models are compressed in 7z format, they need to be uncompressed before they can be used with other modules, use `run_decompression.sh` to decompress files.
 
 
 
