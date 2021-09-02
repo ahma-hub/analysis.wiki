@@ -6,8 +6,8 @@ This repository contains documentation of code, datasets and models for the pape
 The wiki structure is as follows
 1. The dataset for malware and benign executable 
 2. Data acquisition code for reproducing the EM traces capture
-3. Analysis Tools to reproduce the results of Machine Learning (ML) and Deep Learning (DL) models
-4. Pre-trained models contains all the pre-trained models for each scenario of ML and DL algorithms.
+3. Pre-trained models contains all the pre-trained models for each scenario of ML and DL algorithms.
+4. Analysis Tools to reproduce the results of Machine Learning (ML) and Deep Learning (DL) models
 
 # Malware and benign dataset
 
@@ -104,6 +104,10 @@ Example of traces capture:
 
 This will capture 3000 traces from the oscilloscope, execute Bashlite malware on the target device with the path defined in cmdFile_bashlite.csv, and output traces to folder `./bashlite-2.43s-2Mss` on host analysis machine. The oscilloscope will be executed in Block mode with sampling frequency "80". For more details please refer to `data-acquisition` repository.
 
+
+# Pre-trained models
+This repository contains all the pre-trained models for each scenario and each Deep Learning (DL) and Machine Learning (ML) algorithms. Deep Learning models are compressed in 7z format, they need to be uncompressed before they can be used with other modules, use `run_decompression.sh` to decompress files.
+
 # Analysis Tools
 ## Validation of test dataset
 ### Requirements
@@ -160,8 +164,6 @@ For example:
 ```bash
 ./dl_analysis/run_dl.sh ../lists_selected_bandwidth/ ../traces_40bd_overlap_testing ../pre-acc/
 ```
-# Pre-trained models
-This repository contains all the pre-trained models for each scenario and each Deep Learning (DL) and Machine Learning (ML) algorithms. Deep Learning models are compressed in 7z format, they need to be uncompressed before they can be used with other modules, use `run_decompression.sh` to decompress files.
 
 
 
