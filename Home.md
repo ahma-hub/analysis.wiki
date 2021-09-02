@@ -102,7 +102,7 @@ Example of traces capture:
 ./generate_traces_pico.py ./cmdFiles/cmdFile_bashlite.csv -c 3000 -d ./bashlite-2.43s-2Mss/ -t B --timebase 80 -n 5000000
 ```
 
-This will capture 3000 traces from the oscilloscope, execute Bashlite malware on target device with path defined in cmdFile_bashlite.csv, and output traces to folder `./bashlite-2.43s-2Mss` on host analysis machine. The oscilloscope will be executed in Block mode for oscilloscope under sampling frequency "80". For more details please refer to `data-acquisition` repository.
+This will capture 3000 traces from the oscilloscope, execute Bashlite malware on the target device with the path defined in cmdFile_bashlite.csv, and output traces to folder `./bashlite-2.43s-2Mss` on host analysis machine. The oscilloscope will be executed in Block mode with sampling frequency "80". For more details please refer to `data-acquisition` repository.
 
 # Analysis Tools
 ## Validation of test dataset
@@ -112,16 +112,16 @@ To be able to run the analysis you (might) need python 3.6 and the required pack
 pip install -r requirements.txt
 ```
 ### Test dataset
-The testing spectrograms used in the paper can be dowload on the following website
+The testing spectrograms used in the paper can be downloaded on the following website
 ```
 https://zenodo.org/record/4668577
 ```
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4668577.svg)](https://doi.org/10.5281/zenodo.4668577)
 
 ### Evaluation of test dataset
-1. Initalization
+1. Initialization
 
-In order to initialize the location of the data you previously dowloaded, inside 
+In order to initialize the location of the data you previously downloaded, inside 
 the lists you need to run the script ``update_lists.sh``:
 ```bash
 ./update_lists  [directory where are stored the list] [directory where are stored the downloaded traces]
@@ -132,7 +132,7 @@ For example:
 ```
 
 2. Evaluation of Machine Learning (ML)
-To run the computation of the all the machine learning experiments, you can use
+To run the computation of all the machine learning experiments, you can use
 the script ``run_ml.sh``:
 
 ```
@@ -147,7 +147,7 @@ For example:
 ```
 3. Evaluation of Deep Learning (DL) 
 
-To run the computation of the all the deep learning experiments, you can use
+To run the computation of all the deep learning experiments, you can use
 the script ``run_dl.sh``:
 
 ```
@@ -158,7 +158,7 @@ The results are stored in the file ```evaluation_log_DL.txt```.
 
 For example:
 ```bash
-./dl_analysis/run_ml.sh ../lists_selected_bandwidth/ ../traces_40bd_overlap_testing ../pre-acc/
+./dl_analysis/run_dl.sh ../lists_selected_bandwidth/ ../traces_40bd_overlap_testing ../pre-acc/
 ```
 # Pre-trained models
 This repository contains all the pre-trained models for each scenario and each Deep Learning (DL) and Machine Learning (ML) algorithms. Deep Learning models are compressed in 7z format, they need to be uncompressed before they can be used with other modules, use `run_decompression.sh` to decompress files.
