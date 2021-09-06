@@ -136,13 +136,15 @@ In order to update the location of the data, you previously dowloaded, inside
 the lists you need to run the script ``update_lists.sh``:
 
 ```
-./update_lists  [directory where are stored the list] [directory where are stored the traces]
+./update_lists  [directory where the lists are stored] [directory where the (downloaded) traces are stored]
 ```
+
 This must be applyed to directoies ```list_selected_bandwidth``` and ```list_reduced_dataset```
 respectively associated to the datasets: ```traces_selected_bandwidth.zip``` and ```raw_data_reduced_dataset.zip```
 
 For example:
-```bash
+
+``` 
 ./update_lists  ./lists_selected_bandwidth/ ./traces_selected_bandwidth
 ```
 
@@ -158,9 +160,9 @@ The results are stored in the file ```ml_analysis/log-evaluation_selected_bandwi
 Models and accumulators are available in the repository named ``pretrained_models``.
 
 For example:
-```bash
-.run_ml_on_extracted_bandwidth.sh lists_selected_bandwidth/ \
-                                  ../pretrained_models/ ../pretrained_models/ACC
+
+```
+./run_ml_on_extracted_bandwidth.sh lists_selected_bandwidth/ ../pretrained_models/ ../pretrained_models/ACC
 ```
 
 ```
@@ -174,16 +176,15 @@ To run the computation of all the deep learning experiments, you can use
 the script ``run_dl.sh``:
 
 ```
-./run_dl.sh  [directory where the lists are stored] [directory where the models are stored] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ]
+./run_dl.sh  [directory where the lists are stored] [parent directory where the models are stored with subdirectories MLP/ and CNN/ (precomputed in pretrained_models/{CNN and MLP})] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ]
 ```
 
 The results are stored in the file ```evaluation_log_DL.txt```.
 
 For example:
-```bash
-./dl_analysis/run_dl.sh ../lists_selected_bandwidth/ ../traces_40bd_overlap_testing ../pre-acc/
+
+```
+./run_dl.sh ../lists_selected_bandwidth/ ../pretrained_models/ ../pre-acc/
 ```
 
 
-
-z
