@@ -128,7 +128,7 @@ https://zenodo.org/record/4668577
 In order to initialize the location of the data you previously downloaded, inside 
 the lists you need to run the script ``update_lists.sh``:
 ```bash
-./update_lists  [directory where are stored the list] [directory where are stored the downloaded traces]
+./update_lists  [directory where the lists are stored] [directory where the (downloaded) traces are stored]
 ```
 For example:
 ```bash
