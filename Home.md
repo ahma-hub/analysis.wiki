@@ -173,10 +173,10 @@ The results are stored in the file ```ml_analysis/log-evaluation_reduced_dataset
 3. Evaluation of Deep Learning (DL) 
 
 To run the computation of all the deep learning experiments, you can use
-the script ``run_dl.sh``:
+the script ``run_dl_on_selected_bandwidth.sh``:
 
 ```
-./run_dl.sh  [directory where the lists are stored] [parent directory where the models are stored with subdirectories MLP/ and CNN/ (precomputed in pretrained_models/{CNN and MLP})] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ]
+./run_dl_on_selected_bandwidth.sh  [directory where the lists are stored] [parent directory where the models are stored with subdirectories MLP/ and CNN/ (precomputed in pretrained_models/{CNN and MLP})] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ]
 ```
 
 The results are stored in the file ```evaluation_log_DL.txt```.
@@ -184,7 +184,7 @@ The results are stored in the file ```evaluation_log_DL.txt```.
 For example:
 
 ```
-./run_dl.sh ../lists_selected_bandwidth/ ../pretrained_models/ ../pre-acc/
+./run_dl_on_selected_bandwidth.sh ../lists_selected_bandwidth/ ../pretrained_models/ ../pre-acc/
 ```
 
 
