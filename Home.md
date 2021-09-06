@@ -116,39 +116,58 @@ To be able to run the analysis you (might) need python 3.6 and the required pack
 pip install -r requirements.txt
 ```
 ### Test dataset
-The testing spectrograms used in the paper can be downloaded on the following website
+Two dataset are available to reproduce the results on the following website 
+
 ```
-https://zenodo.org/record/4668577
+https://zenodo.org/record/5414107
 ```
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4668577.svg)](https://doi.org/10.5281/zenodo.4668577)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5414107.svg)](https://doi.org/10.5281/zenodo.5414107)
+
+The two dataset are:
+
+ - ``traces_selected_bandwidth.zip:`` the extracted bandwidth (40) of spectrograms from the testing dataset to reproduce the classification results presented in the paper,
+ - ``raw_data_reduced_dataset.zip:`` a reduce set of the raw electromagnetic traces to reproduce the end-to-end process (pre-processing and classification).
+
 
 ### Evaluation of test dataset
 1. Initialization
 
-In order to initialize the location of the data you previously downloaded, inside 
+In order to update the location of the data, you previously dowloaded, inside 
 the lists you need to run the script ``update_lists.sh``:
-```bash
-./update_lists  [directory where are stored the list] [directory where are stored the downloaded traces]
+
 ```
+./update_lists  [directory where are stored the list] [directory where are stored the traces]
+```
+This must be applyed to directoies ```list_selected_bandwidth``` and ```list_reduced_dataset```
+respectively associated to the datasets: ```traces_selected_bandwidth.zip``` and ```raw_data_reduced_dataset.zip```
+
 For example:
 ```bash
-./update_lists  ./lists_selected_bandwidth/ ./traces_40bd_overlap_testing
+./update_lists  ./lists_selected_bandwidth/ ./traces_selected_bandwidth
 ```
 
 2. Evaluation of Machine Learning (ML)
-To run the computation of all the machine learning experiments, you can use
-the script ``run_ml.sh``:
+To run the computation of the all the machine learning experiments, you can use
+the scripts ``run_ml_on_reduced_dataset.sh`` and ``run_ml_on_extracted_bandwidth.sh``:
 
 ```
-./run_ml.sh  [directory where the lists are stored] [directory where the models are stored] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ]
+./run_ml_on_extracted_bandwidth.sh  [directory where the lists are stored] [directory where the models are stored] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ]
 ```
 
-The results are stored in the file ```log-evaluation.txt```.
+The results are stored in the file ```ml_analysis/log-evaluation_selected_bandwidth.txt```.
+Models and accumulators are available in the repository named ``pretrained_models``.
 
 For example:
 ```bash
-./ml_analysis/run_ml.sh ../lists_selected_bandwidth/ ../traces_40bd_overlap_testing ../pre-acc/
+.run_ml_on_extracted_bandwidth.sh lists_selected_bandwidth/ \
+                                  ../pretrained_models/ ../pretrained_models/ACC
 ```
+
+```
+./run_ml_on_reduced_dataset.sh  
+```
+The results are stored in the file ```ml_analysis/log-evaluation_reduced_dataset.txt```.
+
 3. Evaluation of Deep Learning (DL) 
 
 To run the computation of all the deep learning experiments, you can use
@@ -167,3 +186,4 @@ For example:
 
 
 
+z
