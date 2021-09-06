@@ -172,7 +172,7 @@ The results are stored in the file ```ml_analysis/log-evaluation_reduced_dataset
 
 3. Evaluation of Deep Learning (DL) 
 
-To run the computation of all the deep learning experiments, you can use
+To run the computation of all the deep learning experiments on the testing dataset with pre-trained models, you can use
 the script ``run_dl_on_selected_bandwidth.sh``:
 
 ```
