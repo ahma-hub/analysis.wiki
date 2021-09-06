@@ -155,7 +155,7 @@ To run the computation of all the deep learning experiments, you can use
 the script ``run_dl.sh``:
 
 ```
-./run_dl.sh  [directory where the lists are stored] [directory where the models are stored] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ]
+./run_dl.sh  [directory where the lists are stored] [parent directory where the models are stored with subdirectories MLP/ and CNN/ (precomputed in pretrained_models/{CNN and MLP})] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ]
 ```
 
 The results are stored in the file ```evaluation_log_DL.txt```.
