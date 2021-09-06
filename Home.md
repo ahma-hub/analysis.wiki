@@ -162,7 +162,7 @@ The results are stored in the file ```evaluation_log_DL.txt```.
 
 For example:
 ```bash
-./dl_analysis/run_dl.sh ../lists_selected_bandwidth/ ../precomputed_models/ ../pre-acc/
+./dl_analysis/run_dl.sh ../lists_selected_bandwidth/ ../pretrained_models/ ../pre-acc/
 ```
 
 
