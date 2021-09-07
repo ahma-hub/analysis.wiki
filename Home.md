@@ -4,10 +4,10 @@ This repository contains documentation of code, datasets and models for the pape
 
 # Structure of the wiki
 The wiki structure is as follows
-1. The dataset for malware and benign executable 
-2. Data acquisition code for reproducing the EM traces capture
-3. Pre-trained models contains all the pre-trained models for each scenario of ML and DL algorithms.
-4. Analysis Tools to reproduce the results of Machine Learning (ML) and Deep Learning (DL) models
+1. The dataset for malware and benign executable (see Section 4 in the paper).
+2. Data acquisition code for reproducing the EM traces capture (see Section 5.2-6.1 in the paper).
+3. Pre-trained models contains all the pre-trained models for each scenario of ML and DL algorithms (see Section 6.2 in the paper).
+4. Analysis tools to reproduce the results of Machine Learning (ML) and Deep Learning (DL) models (Section 7 in the paper).
 
 # Malware and benign dataset
 
