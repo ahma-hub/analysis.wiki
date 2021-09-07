@@ -196,7 +196,7 @@ the script ``run_dl_on_reduced_dataset.sh``:
 ```
 The models are stored as ``h5``-files in the same directory with the name of the classification scenario.
 
-# Results
+# Results with "the extracted bandwidth" dataset
 |                |    |                              |                              |                                  |                                  |
 |----------------|----|------------------------------|------------------------------|----------------------------------|----------------------------------|
 |    scenario    |  # | MLP  AC [${\epsilon}_{opt}$] | CNN  AC [${\epsilon}_{opt}$] | LDA + NB AC [${\epsilon}_{opt}$] | LDA + NB AC [${\epsilon}_{opt}$] |
