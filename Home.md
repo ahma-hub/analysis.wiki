@@ -197,13 +197,13 @@ the script ``run_dl_on_reduced_dataset.sh``:
 The models are stored as ``h5``-files in the same directory with the name of the classification scenario.
 
 # Results with "the extracted bandwidth" dataset
-|                |    |                              |                              |                                  |                                  |
-|----------------|----|------------------------------|------------------------------|----------------------------------|----------------------------------|
-|    scenario    |  # | MLP  AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] | CNN  AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] | LDA + NB AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] | LDA + NB AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] |
-| Type           | 4  | 99.75% [28]                  | 99.82% [28]                  | 97.97% [22]                      | 98.07% [22]                      |
-| Family         | 2  | 98.57% [28]                  | 99.61% [28]                  | 97.19% [28]                      | 97.27% [28]                      |
-| Virtualization | 2  | 95.60% [20]                  | 95.83% [24]                  | 91.29% [6]                       | 91.25% [6]                       |
-| Packer         | 2  | 93.39% [28]                  | 94.96% [20]                  | 83.62% [16]                      | 83.58% [16]                      |
-| Obfuscation    | 7  | 73.79% [28]                  | 82.70% [24]                  | 64.29% [10]                      | 64.47% [10]                      |
-| Executable     | 35 | 73.56% [24]                  | 82.28% [24]                  | 70.92% [28]                      | 71.84% [28]                      |
-| Novelty        | 5  | 88.41% [16]                  | 98.85% [24]                  | 98.25% [6]                       | 98.61% [10]                      |
+|                          |    |                              |                              |                                  |                                  |
+|--------------------------|----|------------------------------|------------------------------|----------------------------------|----------------------------------|
+|    scenario              |  # | MLP  AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] | CNN  AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] | LDA + NB AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] | LDA + NB AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] |
+| Type                     | 4  | 99.75% [28]                  | **99.82%** [28]                  | 97.97% [22]                      | 98.07% [22]                      |
+| Family                   | 2  | 98.57% [28]                  | **99.61%** [28]                  | 97.19% [28]                      | 97.27% [28]                      |
+| Virtualization           | 2  | 95.60% [20]                  | **95.83%** [24]                  | 91.29% [6]                       | 91.25% [6]                       |
+| Packer                   | 2  | 93.39% [28]                  | **94.96%** [20]                  | 83.62% [16]                      | 83.58% [16]                      |
+| Obfuscation              | 7  | 73.79% [28]                  | **82.70%** [24]                  | 64.29% [10]                      | 64.47% [10]                      |
+| Executable               | 35 | 73.56% [24]                  | **82.28%** [24]                  | 70.92% [28]                      | 71.84% [28]                      |
+| Novelty (familly)        | 5  | 88.41% [16]                  | **98.85%** [24]                  | 98.25% [6]                       | 98.61% [10]                      |
