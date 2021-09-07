@@ -188,4 +188,9 @@ For example:
 ./run_dl_on_selected_bandwidth.sh ../lists_selected_bandwidth/ ../pretrained_models/ ../pre-acc/
 ```
 
+To train and store pre-trained models for the MLP and CNN architecture using the reduced dataset (downloaded from zenodo), you can use 
+the script ``run_dl_on_reduced_dataset.sh``:
 
+```
+./run_dl_on_reduced_dataset.sh  [directory where the lists are stored] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ] [DL architecture {cnn or mlp}] [number of epochs (e.g. 100)] [batch size (e.g. 100)]
+```
