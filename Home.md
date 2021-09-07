@@ -195,3 +195,15 @@ the script ``run_dl_on_reduced_dataset.sh``:
 ./run_dl_on_reduced_dataset.sh  [directory where the lists are stored] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ] [DL architecture {cnn or mlp}] [number of epochs (e.g. 100)] [batch size (e.g. 100)]
 ```
 The models are stored as ``h5``-files in the same directory with the name of the classification scenario.
+
+# Results
+|                |    |                              |                              |                                  |                                  |
+|----------------|----|------------------------------|------------------------------|----------------------------------|----------------------------------|
+|    scenario    |  # | MLP  AC [${\epsilon}_{opt}$] | CNN  AC [${\epsilon}_{opt}$] | LDA + NB AC [${\epsilon}_{opt}$] | LDA + NB AC [${\epsilon}_{opt}$] |
+| Type           | 4  |                              |                              | 97.97% [22]                      | 98.07% [22]                      |
+| Family         | 2  |                              |                              | 97.19% [28]                      | 97.27% [28]                      |
+| Virtualization | 2  |                              |                              | 91.29% [6]                       | 91.25% [6]                       |
+| Packer         | 2  |                              |                              | 83.62% [16]                      | 83.58% [16]                      |
+| Obfuscation    | 7  |                              |                              | 64.29% [10]                      | 64.47% [10]                      |
+| Executable     | 35 |                              |                              | 70.92% [28]                      | 71.84% [28]                      |
+| Novelty        | 5  |                              |                              | 98.25% [6]                       | 98.61% [10]                      |
