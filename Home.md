@@ -149,6 +149,7 @@ For example:
 ```
 
 2. Evaluation of Machine Learning (ML)
+
 To run the computation of the all the machine learning experiments, you can use
 the scripts ``run_ml_on_reduced_dataset.sh`` and ``run_ml_on_extracted_bandwidth.sh``:
 
