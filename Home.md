@@ -199,7 +199,7 @@ The models are stored as ``h5``-files in the same directory with the name of the
 # Results with "the extracted bandwidth" dataset
 |                |    |                              |                              |                                  |                                  |
 |----------------|----|------------------------------|------------------------------|----------------------------------|----------------------------------|
-|    scenario    |  # | MLP  AC [${\epsilon}_{opt}$] | CNN  AC [${\epsilon}_{opt}$] | LDA + NB AC [${\epsilon}_{opt}$] | LDA + NB AC [${\epsilon}_{opt}$] |
+|    scenario    |  # | MLP  AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] | CNN  AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] | LDA + NB AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] | LDA + NB AC [<img src="https://render.githubusercontent.com/render/math?math={\epsilon}_{opt}">] |
 | Type           | 4  | 99.75% [28]                  | 99.82% [28]                  | 97.97% [22]                      | 98.07% [22]                      |
 | Family         | 2  | 98.57% [28]                  | 99.61% [28]                  | 97.19% [28]                      | 97.27% [28]                      |
 | Virtualization | 2  | 95.60% [20]                  | 95.83% [24]                  | 91.29% [6]                       | 91.25% [6]                       |
