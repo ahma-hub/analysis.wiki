@@ -195,6 +195,7 @@ the script ``run_dl_on_reduced_dataset.sh``:
 ./run_dl_on_reduced_dataset.sh  [directory where the lists are stored] [directory where the accumulated data is stored (precomputed in pretrained_models/ACC) ] [DL architecture {cnn or mlp}] [number of epochs (e.g. 100)] [batch size (e.g. 100)]
 ```
 The models are stored as ``h5``-files in the same directory with the name of the classification scenario.
+Validation accuracies over all scenarios and bandwidths are stored in ``training_log_{mlp,cnn}.txt``.
 
 # Results with "the extracted bandwidth" dataset
 |                          |    |                              |                              |                                  |                                  |
