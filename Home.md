@@ -77,7 +77,7 @@ We use Langer PA-303 +30dB for amplifier, connected to a H-Field Probe (Langer R
 
 ### Wrapper configuration
 
-To trigger the oscilloscope, we launch a [wrapper](./wrapper) program on the device. This wrapper will simply send the trigger and launch the program we want to monitor for the according time. It is automatically called by generate\_traces\_pico.py. You just need to precise its path on the monitored device. The compiled wrapper can be stored in `/home/pi/wrapper` or its path can be modified in `generate_traces_pico.py `.
+To trigger the oscilloscope, we launch a [wrapper](./wrapper) program on the device. This wrapper will simply send the trigger and launch the program we want to monitor for the according time. It is automatically called by generate\_traces\_pico.py. You just need to precise its path on the monitored device. The compiled wrapper can be stored in `/home/pi/wrapper` or its path can be modified in `generate_traces_pico.py `. The wrapper has already configured Raspberry Pi Plug P1 pin 11, which is GPIO pin 17, as the trigger input for the oscilloscope.
 
 ### Command file
 
